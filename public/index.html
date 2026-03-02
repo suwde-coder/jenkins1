@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ödev Takip Sistemi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="theme-switch-wrapper">
+            <label class="theme-switch" for="checkbox">
+                <input type="checkbox" id="checkbox" onclick="toggleTheme()" />
+                <div class="slider round"></div>
+            </label>
+            <em>Karanlık Mod</em>
+        </div>
+
+        <header>
+            <h1>Ödev Takip Sistemi</h1>
+            <p>Jenkins CI/CD ile Güçlendirilmiş</p>
+            <div id="statsPanel" class="stats-panel">
+                Yükleniyor...
+            </div>
+        </header>
+
+        <section class="add-homework">
+            <div class="input-group">
+                <input type="text" id="homeworkTitle" placeholder="Ödev Başlığı">
+                <input type="date" id="homeworkDate">
+            </div>
+            <input type="text" id="attachmentUrl" placeholder="Ek Bağlantı URL (Opsiyonel)"
+                style="margin-bottom: 15px;">
+            <textarea id="homeworkDesc" placeholder="Ödev Açıklaması"></textarea>
+            <button onclick="addHomework()">Ödev Ekle</button>
+        </section>
+
+        <section class="homework-list">
+            <div class="list-header">
+                <h2>Ödevlerim</h2>
+                <input type="text" id="searchInput" placeholder="Ödev Ara..." onkeyup="filterHomeworks()">
+            </div>
+            <div id="listContainer"></div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

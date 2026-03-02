@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Matematik Ödevi",
+    "description": "Sayfa 50-60 arası çözülecek.",
+    "completed": true,
+    "dueDate": "2026-03-01"
+  },
+  {
+    "id": 2,
+    "title": "Jenkins Araştırması",
+    "description": "Pipeline yapıları incelenecek.",
+    "completed": true,
+    "dueDate": "2026-02-25"
+  },
+  {
+    "id": 3,
+    "title": "Test Ödevi",
+    "description": "Açıklama",
+    "dueDate": "Tarih Belirtilmedi",
+    "completed": false
+  }
+]
